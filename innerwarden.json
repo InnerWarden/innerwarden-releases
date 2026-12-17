@@ -1,5 +1,5 @@
 {
-  "version": "1.6.19",
+  "version": "1.6.20",
   "description": "InnerWarden Community: a free, open-source (Apache-2.0) guardrail for AI agents that screens shell commands and MCP tool calls before they run. No admin rights, no kernel driver.",
   "homepage": "https://innerwarden.com",
   "license": "Apache-2.0",
@@ -10,11 +10,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/InnerWarden/innerwarden-releases/releases/download/iw-guard/innerwarden-windows-x86_64.exe#/innerwarden.exe",
-      "hash": "c4c47da0f071c593705245762f842777ac08d25bcba907e4ae345781a34ae92e"
+      "hash": "d3cd642b3679ee73ecb3a5323755d0fd8357d9a165ab6bc3637f29884d2e41aa"
     },
     "arm64": {
       "url": "https://github.com/InnerWarden/innerwarden-releases/releases/download/iw-guard/innerwarden-windows-aarch64.exe#/innerwarden.exe",
-      "hash": "faac2fbe7c96d48e96838d8166ae8fdb1e231c4f1d89a0c2dcb83f650be0346e"
+      "hash": "2ed0fab18ad78890400102410421551a1d36995ed879d0ca41e6ad995d61732b"
     }
   },
   "bin": [
